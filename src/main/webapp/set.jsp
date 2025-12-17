@@ -1,8 +1,6 @@
 <%@ page language = "java" contentType="text/html; charset=ISO-8859-1"
 pageEncoding="ISO-8859-1" %>
-
-<%@taglib uri="http://www.oracle.com/technetwork/java/index/html" prefix="c" %>
-
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" >
@@ -13,7 +11,7 @@ pageEncoding="ISO-8859-1" %>
         <h1>
             <c:set var="name" value="John"/>
             My name is
-            <c:out value="\${name}"/>
+            <c:out value="${name}"/>
 
         </h1>
     </body>
